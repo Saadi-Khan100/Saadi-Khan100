@@ -34,7 +34,6 @@ whoami:
   alias:      n3urox
   location:   Karachi, Pakistan
   degree:     BS Cybersecurity, DUET, Class of 2026
-  also:       Software Engineering diploma at Aptech Learning
   focus:
     - offensive security
     - defensive security
