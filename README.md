@@ -147,6 +147,14 @@ Also publishing deep-dive writeups on **[Medium](https://medium.com/@saadsaeed10
 
 ---
 
+## <img src="https://media.giphy.com/media/jpVnC65DmYeyRL4LHS/giphy.gif" width="28"> Snake eating my contributions
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Saadi-Khan100/Saadi-Khan100/output/github-contribution-grid-snake-dark.svg" alt="snake animation" />
+</p>
+
+---
+
 ## <img src="https://media.giphy.com/media/MWSRkVoNaC30A3iIUV/giphy.gif" width="28"> Let's connect
 
 <p align="center">
