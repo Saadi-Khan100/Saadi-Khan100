@@ -69,19 +69,44 @@ whoami:
 
 ## <img src="https://media.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif" width="28"> Featured projects
 
-<p align="center">
-  <a href="https://github.com/Saadi-Khan100/MobHound">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Saadi-Khan100&repo=MobHound&theme=tokyonight&hide_border=true&bg_color=0D1117" />
-  </a>
-  <a href="https://github.com/Saadi-Khan100/tryhackme">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Saadi-Khan100&repo=tryhackme&theme=tokyonight&hide_border=true&bg_color=0D1117" />
-  </a>
-</p>
-<p align="center">
-  <a href="https://github.com/Saadi-Khan100/ctf-writeups">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Saadi-Khan100&repo=ctf-writeups&theme=tokyonight&hide_border=true&bg_color=0D1117" />
-  </a>
-</p>
+<table align="center">
+  <tr>
+    <td align="center">
+      <a href="https://github.com/Saadi-Khan100/MobHound">
+        <img src="https://img.shields.io/badge/-MobHound-00D9FF?style=for-the-badge&logo=github&logoColor=white" />
+      </a>
+    </td>
+    <td>Mobile security + malware analysis suite, YARA rules plus AI/ML scanner (my FYP)</td>
+  </tr>
+  <tr>
+    <td align="center">
+      <a href="https://github.com/Saadi-Khan100/tryhackme">
+        <img src="https://img.shields.io/badge/-tryhackme-00D9FF?style=for-the-badge&logo=tryhackme&logoColor=white" />
+      </a>
+    </td>
+    <td>TryHackMe room walkthroughs, Advent of Cyber 2026 and more</td>
+  </tr>
+  <tr>
+    <td align="center">
+      <a href="https://github.com/Saadi-Khan100/ctf-writeups">
+        <img src="https://img.shields.io/badge/-ctf--writeups-00D9FF?style=for-the-badge&logo=github&logoColor=white" />
+      </a>
+    </td>
+    <td>CTF competition writeups, red team and blue team</td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="https://img.shields.io/badge/-ArgusNIDS-A0A0A0?style=for-the-badge&logo=github&logoColor=white" />
+    </td>
+    <td>Hybrid network intrusion detection system</td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="https://img.shields.io/badge/-CloudWarden-A0A0A0?style=for-the-badge&logo=amazonaws&logoColor=white" />
+    </td>
+    <td>AWS cloud security posture management tool</td>
+  </tr>
+</table>
 
 Also publishing deep-dive writeups on **[Medium](https://medium.com/@saadsaeed1019)**.
 
@@ -114,35 +139,10 @@ Also publishing deep-dive writeups on **[Medium](https://medium.com/@saadsaeed10
 
 ---
 
-## <img src="https://media.giphy.com/media/dWesBcTLavkZuG35MI/giphy.gif" width="28"> GitHub stats
+## <img src="https://media.giphy.com/media/dWesBcTLavkZuG35MI/giphy.gif" width="28"> GitHub streak
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Saadi-Khan100&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&icon_color=00D9FF&title_color=00D9FF&count_private=true" height="180" alt="stats" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Saadi-Khan100&theme=tokyonight&hide_border=true&background=0D1117&stroke=00D9FF&ring=00D9FF&fire=FF6E6E&currStreakLabel=00D9FF" height="180" alt="streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Saadi-Khan100&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&langs_count=8" height="180" alt="top langs" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Saadi-Khan100&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=00D9FF&line=00D9FF&point=ffffff&area=true&area_color=00D9FF" alt="activity graph" />
-</p>
-
----
-
-## <img src="https://media.giphy.com/media/ZD9QvGUEDRTzVrLcLI/giphy.gif" width="28"> Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Saadi-Khan100&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=10" alt="trophies" />
-</p>
-
----
-
-## <img src="https://media.giphy.com/media/jpVnC65DmYeyRL4LHS/giphy.gif" width="28"> Snake eating my contributions
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Saadi-Khan100/Saadi-Khan100/output/github-contribution-grid-snake-dark.svg" alt="snake animation" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Saadi-Khan100&theme=tokyonight&hide_border=true&background=0D1117&stroke=00D9FF&ring=00D9FF&fire=FF6E6E&currStreakLabel=00D9FF" alt="streak" />
 </p>
 
 ---
